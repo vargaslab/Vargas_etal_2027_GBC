@@ -1,0 +1,6 @@
+intensity_class,class_rank,quantile_prob,sigma_dissimilarity_threshold,variable_set,variable_label,method
+All land,1,0,2.8335098452723e-10,MAT_PPT_VPD,MAT + PPT + VPD,Mahony_style_sigma_dissimilarity
+Top 50%,2,0.5,0.00302735905982606,MAT_PPT_VPD,MAT + PPT + VPD,Mahony_style_sigma_dissimilarity
+Top 25%,3,0.75,0.012689126640011,MAT_PPT_VPD,MAT + PPT + VPD,Mahony_style_sigma_dissimilarity
+Top 10%,4,0.9,0.0529158043393093,MAT_PPT_VPD,MAT + PPT + VPD,Mahony_style_sigma_dissimilarity
+Top 5%,5,0.95,0.134873133390184,MAT_PPT_VPD,MAT + PPT + VPD,Mahony_style_sigma_dissimilarity

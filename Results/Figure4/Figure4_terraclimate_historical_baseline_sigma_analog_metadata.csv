@@ -1,0 +1,11 @@
+field,value
+climate_grid,TerraClimate fields aggregated to a 0.5-degree grid
+modern_state,"Per-cell 2001-2024 period-mean MAT, PPT, and VPD vector"
+historical_candidate_state,"Per-cell 1958-2000 period-mean MAT, PPT, and VPD vector"
+analog_search_scope,Global search across all valid terrestrial 0.5-degree cells retained after CGS aggregation
+annual_states_used_in_search,No; annual values are used to estimate period means and each focal cell's historical covariance
+candidate_screening,Nearest 1000 candidates identified with a global covariance metric before final local-distance evaluation
+final_distance,Mahalanobis distance from each modern cell to candidate historical period means using the focal cell's 1958-2000 covariance matrix
+sigma_transform,Mahalanobis distance squared transformed to sigma dissimilarity using chi-square df=3 and a two-sided normal equivalent
+covariance_regularization,Small ridge regularization applied to all covariance inversions; non-positive definite focal covariance matrices are flagged
+cgs_aggregation,5-km MODISRI CGS values aggregated to the TerraClimate 0.5-degree grid using MODISRI cell-area weights

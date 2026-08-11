@@ -1,0 +1,3 @@
+component,lower_q05,upper_q95,contribution,high_CGS_reference_network,high_CGS_threshold
+gap_mean_CGS,0.065077916122109,0.349227065630515,unweighted_geometric_mean,FLUXNET_Shuttle,0.424923329348339
+isolation_nearest_site,0.0111991125208715,0.137385899829828,unweighted_geometric_mean,FLUXNET_Shuttle,0.424923329348339
