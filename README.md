@@ -2,7 +2,7 @@
 
 This repository provides analysis and figure-generation code accompanying the manuscript:
 
-**Updated global ecosystem flux observations improve representativeness but leave persistent gaps in global-change inference**
+**Improved global ecosystem flux observations leave persistent gaps for global-change inference**
 
 Rodrigo Vargas, Ashley Ballantyne, Ben Bond-Lamberty, K. Arthur Endsley, Etienne Fluet-Chouinard, Huong Le, Zhihua Liu, Henry W. Loescher, and Shuzheng Luo.
 
