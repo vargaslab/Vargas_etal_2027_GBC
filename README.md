@@ -1,6 +1,6 @@
 # FLUXNET representativeness
 
-Code and supporting tables for **Larger FLUXNET site compilations leave persistent gaps in water and carbon fluxes for global-change inference**, by Vargas, Ballantyne, Bond-Lamberty, Endsley, Fluet-Chouinard, Le, Liu, Loescher and Luo.
+Code and supporting tables for **Larger FLUXNET site compilations leave persistent gaps in water and carbon fluxes limiting global-change inference**, by Vargas, Ballantyne, Bond-Lamberty, Endsley, Fluet-Chouinard, Le, Liu, Loescher and Luo. Global Biogeochemical Cycles.
 
 The analysis uses 212 FLUXNET2015 sites, 716 FLUXNET Shuttle sites and a historical inventory of 2,190 site identifiers (2,181 matched to the functional domain). This repository contains the scientific calculations and scripts for Figures 1–6, Figures S1–S7 and Tables S1–S3.
 
@@ -19,7 +19,7 @@ The analysis uses 212 FLUXNET2015 sites, 716 FLUXNET Shuttle sites and a histori
 
 ## Data
 
-The companion dataset has reserved DOI [10.5281/zenodo.25265961](https://doi.org/10.5281/zenodo.25265961). The deposit is currently a draft. Place its ten files directly in `Data/Zenodo/`, without renaming them or adding another enclosing folder. See [Data/README.md](Data/README.md) for filenames and descriptions. Retain the CSVs distributed in this repository.
+The companion dataset is available at DOI [10.5281/zenodo.25265961](https://doi.org/10.5281/zenodo.25265961). See [Data/README.md](Data/README.md) for filenames and descriptions. 
 
 ## Create the figures and tables
 
@@ -70,7 +70,7 @@ Rscript Code/07_sensitivity/00_wue_fdr_sensitivity.R
 
 ## Citation and licenses
 
-Cite the study, this [GitHub repository](https://github.com/vargaslab/Vargas_etal_for_peer_review), and the companion data DOI. Author metadata are in [CITATION.cff](CITATION.cff). The repository has no separate code DOI.
+Cite the study, this [GitHub repository](https://github.com/vargaslab/Vargas_etal_2027_GBC), and the companion data DOI. 
 
 Code is distributed under the [MIT license](LICENSE). Original derived data products and supporting numerical tables are distributed under [CC BY-SA 4.0](LICENSE-DATA.txt). Upstream data retain their source-specific terms; the software license of an inventory tool does not license all constituent site data.
 
