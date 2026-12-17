@@ -1,6 +1,6 @@
 # Data used by the figure and table scripts
 
-Place these ten companion data files directly in `Data/Zenodo/`. Reserved dataset DOI: [10.5281/zenodo.25265961](https://doi.org/10.5281/zenodo.25265961); currently a draft.
+Place these ten companion data files directly in `Data/Zenodo/`. Reserved dataset DOI: [10.5281/zenodo.25265961](https://doi.org/10.5281/zenodo.25265961).
 
 | File | Contents and use |
 | --- | --- |
