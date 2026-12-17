@@ -1,7 +1,0 @@
-network,n_site_values,n_metric_bins,TV,p_value,n_simulations,null_TV_median,null_TV_q95,null_TV_max,test_method,panel_stat_label
-FLUXNET_2015,267,10,0.406604673577544,9.99900009999e-05,10000,0.157324063026938,0.188066425499284,0.227243100708247,area-weighted MODIS simulation binned total variation,"TV = 0.407
-p < 0.001"
-FLUXNET_Shuttle,716,10,0.35490610490685,9.99900009999e-05,10000,0.0968365129274799,0.116075427069459,0.146912735371883,area-weighted MODIS simulation binned total variation,"TV = 0.355
-p < 0.001"
-FLUXNET_H,2181,10,0.327747854697318,9.99900009999e-05,10000,0.0556762692749325,0.0669189484665544,0.0876993987751296,area-weighted MODIS simulation binned total variation,"TV = 0.328
-p < 0.001"

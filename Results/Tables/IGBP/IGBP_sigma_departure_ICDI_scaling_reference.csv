@@ -1,6 +1,0 @@
-score,component,lower_bound,upper_q95,threshold_reference,sigma_dissimilarity_threshold,formula
-climate_departure_exposure_index_global,high_climate_departure_area_share,0,0.59837174553742,Top 50% global land climate departure,0.00302735905982606,"sqrt(min(component / upper_q95, 1) products)"
-climate_departure_exposure_index_global,mean_high_climate_departure_z,0,0.0846858664906833,Top 50% global land climate departure,0.00302735905982606,"sqrt(min(component / upper_q95, 1) products)"
-climate_departure_exposure_index_continental,high_climate_departure_area_share,0,0.851462343096238,Top 50% global land climate departure,0.00302735905982606,"sqrt(min(component / upper_q95, 1) products)"
-climate_departure_exposure_index_continental,mean_high_climate_departure_z,0,0.102853355771023,Top 50% global land climate departure,0.00302735905982606,"sqrt(min(component / upper_q95, 1) products)"
-ICDI,RGS_and_climate_departure_exposure_index,,,Top 50% global land climate departure,0.00302735905982606,sqrt(RGS * climate_departure_exposure_index)

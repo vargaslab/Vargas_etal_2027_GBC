@@ -1,9 +1,0 @@
-comparison,display_panel,class,n_cells,area_weight_sum,area_share_pct
-FLUXNET_2015 vs FLUXNET_Shuttle,positive percent-difference classes,50-75%,659446,14155580349626.5,12.7426888762053
-FLUXNET_2015 vs FLUXNET_Shuttle,positive percent-difference classes,25-50%,848945,18223340743491.8,16.4044394962244
-FLUXNET_2015 vs FLUXNET_Shuttle,positive percent-difference classes,>75%,2158027,46323921284269,41.7002554379085
-FLUXNET_2015 vs FLUXNET_Shuttle,positive percent-difference classes,0-25%,1018648,21866162827339.5,19.6836655893507
-FLUXNET_H vs FLUXNET_Shuttle,negative percent-difference classes,-75 to -50%,1150109,24688087212675.7,22.2239291169753
-FLUXNET_H vs FLUXNET_Shuttle,negative percent-difference classes,<-75%,205461,4410398568207.14,3.97018952149196
-FLUXNET_H vs FLUXNET_Shuttle,negative percent-difference classes,-50 to -25%,2045141,43900725384184.4,39.518922657604
-FLUXNET_H vs FLUXNET_Shuttle,negative percent-difference classes,-25 to 0%,1714149,36795695022927.8,33.1230569203243

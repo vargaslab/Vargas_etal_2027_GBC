@@ -1,3 +1,0 @@
-component,lower_bound,upper_q95,index,integrated_index
-sig_WUE_area_share,0,0.477845775457571,"WUE_exposure_index = sqrt(min(component / upper_q95, 1) products)",IWUEI = sqrt(RGS * WUE_exposure_index)
-mean_abs_WUE_slope_sig,0,1.7741700999266e-05,"WUE_exposure_index = sqrt(min(component / upper_q95, 1) products)",IWUEI = sqrt(RGS * WUE_exposure_index)

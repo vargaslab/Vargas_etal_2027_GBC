@@ -1,6 +1,0 @@
-score,component,lower_bound,upper_bound,weight,formula
-RGS,gap_mean_CGS,0.0812332490734716,0.409026060602961,,sqrt(gap01 * isolation01)
-RGS,isolation_nearest_site,0.0192146597831946,0.253126406015337,,sqrt(gap01 * isolation01)
-WUE_exposure_index,sig_WUE_area_share,0,0.709471698113207,,"sqrt(min(component / upper_q95, 1) products)"
-WUE_exposure_index,mean_abs_WUE_slope_sig,0,2.23306187422817e-05,,"sqrt(min(component / upper_q95, 1) products)"
-IWUEI,RGS_and_WUE_exposure_index,,,,sqrt(RGS * WUE_exposure_index)
