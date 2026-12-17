@@ -1,0 +1,7 @@
+Abbreviation,Full name,Definition or interpretation
+CGS,Coverage gap score,Harmonic mean of distances to the five nearest sites in Mahalanobis GPP–ET space; higher values indicate weaker representation.
+RGS,Representation gap score,Combines scaled mean CGS and nearest-site isolation for each LCC; higher values indicate weaker representation.
+WUEexp,Water-use efficiency exposure,Combines the scaled area share with significant WUE trends and scaled mean absolute slope within that area.
+CDexp,Climate-departure exposure,Combines the scaled area share in the upper 50% of climate departure and scaled mean departure within that area.
+IWUEI,Integrated water-use efficiency exposure index,Square root of RGS × WUE exposure; higher values indicate greater coincidence of representation gaps and WUE change.
+ICDI,Integrated climate-departure exposure index,Square root of RGS × climate-departure exposure; higher values indicate greater coincidence of representation gaps and climate departure.
