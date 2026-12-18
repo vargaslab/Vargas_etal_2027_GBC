@@ -1,1 +1,0 @@
-Place the ten files from the companion dataset here, keeping their filenames unchanged. See ../README.md for the list. These data are excluded from Git tracking. The reserved dataset DOI is 10.5281/zenodo.25265961; the draft is not yet public.
