@@ -1,6 +1,6 @@
 # FLUXNET representativeness
 
-Code and supporting tables for **Larger FLUXNET site compilations leave persistent gaps in water-carbon representation that constrain global-change inference.**, by Vargas, Ballantyne, Bond-Lamberty, Endsley, Fluet-Chouinard, Le, Liu, Loescher and Luo. Global Biogeochemical Cycles.
+Code and supporting tables for **Persistent gaps in FLUXNET water-carbon representation constrain global change inference.**, by Vargas, Ballantyne, Bond-Lamberty, Endsley, Fluet-Chouinard, Le, Liu, Loescher and Luo. Global Biogeochemical Cycles.
 
 The analysis uses 212 FLUXNET2015 sites, 716 FLUXNET Shuttle sites and a historical inventory of 2,190 site identifiers. This repository contains the scientific calculations and scripts for Figures 1–6, Figures S1–S7 and Tables S1–S3.
 
