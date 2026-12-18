@@ -1,6 +1,0 @@
-product,source,version,doi_url,source_url,acquisition_date,license_evidence,unresolved
-GPP,Endsley and Zhao 2023,1.0.0,https://doi.org/10.5281/zenodo.7682806,,Not recorded,CC BY 4.0,Local archive-member matching
-ET,Zhao and Endsley 2024,1.0.0,https://doi.org/10.5281/zenodo.13988806,,Not recorded,CC BY-SA 4.0,Local archive-member matching
-FLUXNET Data Explorer,Keenan 2026,v1.0.0,https://doi.org/10.5281/zenodo.20331228,https://fluxnet.org/,June 2026,Apache 2.0 (software only),"Individual site inventory snapshots, historical references and constituent data terms"
-TerraClimate,Abatzoglou et al. 2018,v1.1,https://doi.org/10.1038/sdata.2017.191,https://www.climatologylab.org/terraclimate.html,June 2026,CC BY 4.0 (335 local NetCDF headers),Exact download endpoint and current-release correspondence
-Land cover,Friedl and Sulla-Menashe 2022,MCD12Q1 V6.1,https://doi.org/10.5067/MODIS/MCD12Q1.061,,Not recorded,Unrestricted use/sale/redistribution per product catalog,Original mode-raster construction script unavailable; detailed processing lineage unresolved
