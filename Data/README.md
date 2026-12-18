@@ -25,7 +25,6 @@ The compact CSVs under `Results/` supply site coordinates and climate summaries,
 - GPP: Endsley and Zhao (2023), version 1.0.0, [doi:10.5281/zenodo.7682806](https://doi.org/10.5281/zenodo.7682806), CC BY 4.0.
 - ET: Zhao and Endsley (2024), version 1.0.0, [doi:10.5281/zenodo.13988806](https://doi.org/10.5281/zenodo.13988806), CC BY-SA 4.0.
 - TerraClimate: Abatzoglou et al. (2018), [doi:10.1038/sdata.2017.191](https://doi.org/10.1038/sdata.2017.191), [source website](https://www.climatologylab.org/terraclimate.html). Acquired June 2026. Local NetCDF headers identify v1.1 and CC BY 4.0.
-- Site inventories: [FLUXNET](https://fluxnet.org/) and FLUXNET Data Explorer (Keenan, 2026), v1.0.0, [doi:10.5281/zenodo.20331228](https://doi.org/10.5281/zenodo.20331228). Acquired June 2026. Apache 2.0 applies to the explorer software; individual source-data terms are separate.
 - Land cover: Friedl and Sulla-Menashe (2022), MCD12Q1 V6.1, [doi:10.5067/MODIS/MCD12Q1.061](https://doi.org/10.5067/MODIS/MCD12Q1.061).
 
 The retained [source metadata](source_provenance.csv) record source versions, acquisition dates, license evidence and unconfirmed lineage details. Original derived study products use CC BY-SA 4.0; upstream rights remain applicable.
