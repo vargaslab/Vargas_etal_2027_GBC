@@ -1,19 +1,20 @@
 # Data used by the figure and table scripts
 
-Place these ten companion data files directly in `Data/Zenodo/`. Reserved dataset DOI: [10.5281/zenodo.25265961](https://doi.org/10.5281/zenodo.25265961).
+Place these ten companion data files directly in `Data/Zenodo/`. Dataset DOI: [10.5281/zenodo.25265961](https://doi.org/10.5281/zenodo.25265961).
 
 | File | Contents and use |
 | --- | --- |
-| `MODIS_WUE_Pvalue_5km_2000_2021.tif` | Two-sided p-values for annual WUE trends, 2000–2021. |
-| `MODIS_WUE_Slope_5km_2000_2021.tif` | WUE trend slopes on the native MODIS grid; also supplies map geometry. |
-| `MODIS_WUE_SlopeSig_p005_5km_2000_2021.tif` | Slopes retained where pointwise p < 0.05; other cells are missing. |
-| `part-0.parquet` | Native-grid GPP, ET, IGBP, cell areas, CGS and WUE fields; used by Figures 3, S4 and S5 and the FDR sensitivity calculation. |
-| `analog.csv` | Climate-departure and nearest-analog results, comparing 1958–2000 with 2001–2024. |
-| `Figure4_sigma_climate_departure_representation_map_data.rds` | Prepared climate-departure data for **Figure 5**; the original filename is retained. |
-| `Figure4_WUE_strong_trend_representation_map_data.rds` | Prepared WUE trend and representation data for Figure 4. |
-| `figure2_copula_prepared_data.rds` | Prepared joint GPP–ET distributions for Figures 2 and S2. |
-| `within_igbp_copula_prepared_data.rds` | Within-land-cover-class distributions and summaries for Figure S3. |
-| `FLXNET_H sites.csv` | Historical inventory of 2,190 site identifiers, checked against the Figure 1 compilation. `X_fluxnet` is latitude and `Y_fluxnet` is longitude. |
+| `part-0.parquet` | Final native-grid dataset containing 5,175,093 retained cells, GPP, ET, land-cover classes, WUE trend fields and coverage gap scores (CGS) for the three site compilations. This is a complete readable Parquet file; its original filename is retained. |
+| `analog.csv` | Climate-departure dataset with 58,894 retained 0.5° cells. It compares 2001–2024 climate with historical analogs from 1958–2000 using mean annual temperature, precipitation and vapor pressure deficit. It includes climate moments, analog locations, departure measures, area weights and compilation-specific CGS. |
+| `Figure4_sigma_climate_departure_representation_map_data.rds` | Prepared climate-departure plotting data: `grid`, `map_dt`, `summary_dt` and `threshold_summary`. Used for manuscript **Figure 5**, despite the retained `Figure4` filename. |
+| `Figure4_WUE_strong_trend_representation_map_data.rds` | Prepared WUE plotting data for manuscript **Figure 4**: mapped trend classes, overlap summaries, thresholds, class labels/colors and network information. |
+| `figure2_copula_prepared_data.rds` | Prepared joint GPP–ET distributions for **Figure 2 and Figure S2**: common-reference bins, distribution differences, summaries, total-variation tests and panel/network information. |
+| `within_igbp_copula_prepared_data.rds` | Prepared within-land-cover GPP–ET comparisons for **Figure S3**: bins, class/network summaries, regions, simulation settings and consistency checks. |
+| `FLXNET_H sites.csv` | Historical inventory of 2,190 unique site identifiers. Renamed from `Current_Fluxnet_all_known_sites.csv`; data and columns are unchanged. |
+| `CGS_FLUXNET2015_5km.tif` | 212-site FLUXNET2015 compilation | `CGS_FLUXNET_2015` |
+| `CGS_FLUXNET_Shuttle_5km.tif` | 716-site FLUXNET Shuttle compilation | `CGS_FLUXNET_Shuttle` |
+| `CGS_FLUXNET_H_5km.tif` | Historical inventory of 2,190 site identifiers, | `CGS_FLUXNET_H` |
+
 
 The WUE rasters use the native MODIS sinusoidal grid. Slope units are (kg C m⁻² mm⁻¹) per calendar year. The significant-slope raster is neither a binary mask nor FDR-filtered. Missing values must not be interpreted as zero. Parquet coordinates are projected metres; `analog.csv` coordinates are longitude and latitude. All ten files belong to the companion dataset, although individual plotting scripts use only the relevant subset.
 
