@@ -2,7 +2,7 @@
 
 Code and supporting tables for **Larger FLUXNET site compilations leave persistent gaps in water and carbon fluxes limiting global-change inference**, by Vargas, Ballantyne, Bond-Lamberty, Endsley, Fluet-Chouinard, Le, Liu, Loescher and Luo. Global Biogeochemical Cycles.
 
-The analysis uses 212 FLUXNET2015 sites, 716 FLUXNET Shuttle sites and a historical inventory of 2,190 site identifiers (2,181 matched to the functional domain). This repository contains the scientific calculations and scripts for Figures 1–6, Figures S1–S7 and Tables S1–S3.
+The analysis uses 212 FLUXNET2015 sites, 716 FLUXNET Shuttle sites and a historical inventory of 2,190 site identifiers. This repository contains the scientific calculations and scripts for Figures 1–6, Figures S1–S7 and Tables S1–S3.
 
 ## Files
 
@@ -58,7 +58,7 @@ python3 Code/06_tables/01_build_table_s1.py
 
 Figures are written under `Results/Figures_main/` and `Results/Figures_supplementary/` as PNG and TIFF files; Figure S3 uses its own subfolder. Tables are written under `Results/Tables/Publication/` as DOCX files, with CSV exports where implemented. Figure scripts also export their numerical summaries. Existing generated outputs are overwritten when rerun.
 
-## Scientific calculations
+## Representativeness calculations
 
 The scripts in `01_inputs`, `02_core_metrics` and `03_figure_data` preserve the calculations behind the final products. They use the source-data and intermediate-output paths declared in `00_config`, including `Data/MODIS`, `Data/TerraClimate` and `Data/Site_information`. Their required raw inputs are identified in the scripts and are obtained from the sources listed in [Data/README.md](Data/README.md). These stages are separate from the figure/table commands above. They additionally use `Rcpp`, `rnaturalearth` and a C++ compiler for the exact climate search; individual scripts declare their dependencies.
 
@@ -74,4 +74,3 @@ Cite the study, this [GitHub repository](https://github.com/vargaslab/Vargas_eta
 
 Code is distributed under the [MIT license](LICENSE). Original derived data products and supporting numerical tables are distributed under [CC BY-SA 4.0](LICENSE-DATA.txt). Upstream data retain their source-specific terms; the software license of an inventory tool does not license all constituent site data.
 
-Supported by NASA Terrestrial Ecology grant 80NSSC21K1715 and NASA Carbon Monitoring System grant 80NSSC21K171520.
